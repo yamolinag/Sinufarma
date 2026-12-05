@@ -7,12 +7,33 @@ function agregarProducto(name,price,img){
         const i = factura.findIndex(e => e.nombre == nuevoproducto.nombre)
         console.log(i)
         factura[i].cantidad++
-        console.log(factura[i].cantidad)
+        console.log(factura[i].cantidad);
     }else{
     factura.push(nuevoproducto);
     }
-    renderfactura()
-    calculartotal()
+    renderfactura();
+    calculartotal();
+    notificacion("Producto agregado al carrito", "Se ha agregado exitisamente " + name + " al carrito.", false)
+}
+
+function notificacion(titulo,mensage,error){
+    const box = document.getElementById('msg-box');
+    const new_msg = document.createElement("div");
+    new_msg.classList.add("msg-base")
+    box.appendChild(new_msg)
+
+    void new_msg.offsetWidth;
+    if(error){
+        new_msg.classList.add("msg-error");
+    }else{
+        new_msg.classList.add("msg");
+    }
+    new_msg.innerHTML = `<h2>${titulo}</h2>
+    <p>${mensage}</p>`;
+
+    setTimeout(() => {
+  new_msg.remove()
+}, 2000);
 }
 
 
@@ -59,14 +80,16 @@ function borrarproducto(i){
     console.log(i)
     renderfactura()
     calculartotal()
+    notificacion("Producto eliminado del carrito", "Se ha eliminado " + factura[i].nombre + "del carrito.", true)
 }
 
-function cancelarCompra(x){
+async function cancelarCompra(x){
     if(x){
-        if(confirm("seguro que dease canselar la compra y borrar todos los productos del carrito")){
+        if(await confirm("seguro que dease canselar la compra y borrar todos los productos del carrito")){
             factura.splice(0,factura.length)
             renderfactura()
             calculartotal()
+            notificacion("Compra cancelada", "Se han eliminado todos los productos del carrito.", true)
             return
         }
     }else{
@@ -122,6 +145,7 @@ function cancelar(){
     const prfac = document.getElementById('factura')
     prfac.innerHTML = ``
     ventana.style.display='none'
+    notificacion("Pago Cancelado", "Se ha cancelado la compra en proceso.", true)
 }
 
 function confirmar(){
@@ -130,8 +154,12 @@ function confirmar(){
         window.alert("por favor ingrese su nombre")
         return
     }
-
-    window.alert(usuario + ", usted ha confirmado su compra")
+    let total = 0;
+    factura.forEach(e =>{
+        total += e.cantidad
+    });
+    window.alert(usuario + ", usted ha confirmado su compra");
     cancelar()
     cancelarCompra()
+    notificacion("Compra exitosa", "Su compra de " + total + " productos ha sido efectuada de forma exitosa.");
 }

@@ -25,13 +25,22 @@ h2 {
   transform: translateX(-50%);
   position: relative;
   left: 50vw;
+  justify-content: space-between;
 }
 
 .Producto {
+  display: flex;
+  flex-direction: column;
   background: white;
   border-radius: 10px;
   padding: 5px;
   width: 20vw;
+  justify-content: end;
+  align-items: center;
+}
+
+.Producto:hover{
+  box-shadow: 10px 5px 10px 1px black;
 }
 
 .Producto img {
@@ -95,6 +104,7 @@ footer {
   margin-bottom: 10px;
   border-radius: 10px;
   align-items: center;
+  justify-content: space-between;
   padding: 5px;
 }
 
@@ -139,7 +149,50 @@ label{
   display: flex;
   flex-direction: row;
   gap: 10px;
-  border-bottom-color: #111111;
+  border-bottom-color: #fff3f3;
   border-bottom-width: 1px;
   border-bottom-style:dashed;
+}
+
+#msg-box{
+  position: fixed;
+  width: 40vw;
+  height: 0.01vh;
+  bottom: 2.5vh;
+  right: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  justify-content: end;
+}
+.msg-base{
+  border-style: solid;
+  border-color: #111111;
+  border-width: 1px;
+  border-radius: 20px 0px 20px 20px;
+  margin-bottom: 20px;
+  position: relative;
+  transform: translateY(100%);
+  transition: 500ms;
+  padding: 5px;
+}
+.msg-base h2{
+  color: #f2f2f2;
+}
+
+.msg-base p{
+  color: #f2f2f2;
+}
+.msg{
+  background-color: #39d353;
+  position: relative;
+  transform: translateY(0%);
+  box-shadow: 10px 5px 10px 1px black;
+}
+
+.msg-error{
+  background-color:red;
+  position: relative;
+  transform: translateY(0%);
+  box-shadow: 10px 5px 10px 1px black;
 }
