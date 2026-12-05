@@ -76,11 +76,11 @@ function calculartotal(){
 
 
 function borrarproducto(i){
+    notificacion("Producto eliminado del carrito", "Se ha eliminado " + factura[i].nombre + "del carrito.", true)
     factura.splice(i,1)
     console.log(i)
     renderfactura()
     calculartotal()
-    notificacion("Producto eliminado del carrito", "Se ha eliminado " + factura[i].nombre + "del carrito.", true)
 }
 
 async function cancelarCompra(x){
