@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sinufarma - Tienda Virtual</title>
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+  <header>
+    <h1>Sinufarma</h1>
+    <p> Tu salud en la palma de tu mano. </p>
+  </header>
+
+  
+  <section class="sobre-nosotros">
+    <h2>Sobre Nosotros</h2>
+    <p> Somos una tienda farmaceutica que busca proveer suministros medicos a bajo costo y de forma facilitada. </p>
+    </section>
+
+  
+  <section>
+    <h2>Nuestros Productos</h2>
+    <div class="Productos">
+
+      <span class="Producto">
+        <img src="https://www.plmconnection.com/plmservices/PharmaSearchEngine/Colombia/DEF/SIDEF/400x400/genfar_acetaminofen_tabs_500mg_100caja.png" alt="Acetaminofen">
+        <h3>Acetaminofen sobre  </h3>
+        <p class="price">$ 1500</p>
+        <button onclick="agregarProducto('Acetaminofen sobre ', 1500, 'www.plmconnection.com/plmservices/PharmaSearchEngine/Colombia/DEF/SIDEF/400x400/genfar_acetaminofen_tabs_500mg_100caja.png')">Agregar al Carrito</button>
+      </span>
+
+      <span class="Producto">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwjhVaWP5awdFK37WOvsyXTr1KyT29pHrhpKZKMoG7PGoKVjH55W6RsAQ&s=10" alt="Diclofenaco">
+        <h3> Diclofenaco sobre </h3>
+        <p class="price">$ 2500</p>
+        <button onclick="agregarProducto('Diclofenaco sobre', 2500 , 'encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwjhVaWP5awdFK37WOvsyXTr1KyT29pHrhpKZKMoG7PGoKVjH55W6RsAQ&s=10')">Agregar al Carrito</button>
+      </span>
+
+      <span class="Producto">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBmwBSFVU1KcGJbue0fqF5YN3ZqA9xjUYd625TxsTBGQ&s=10" alt="Tarrito rojo">
+        <h3>Tarrito rojo </h3>
+        <p class="price">$ 10.000</p>
+        <button onclick="agregarProducto('Tarrito rojo', 10000, 'encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBmwBSFVU1KcGJbue0fqF5YN3ZqA9xjUYd625TxsTBGQ&s=10')">Agregar al Carrito</button>
+      </span>
+
+      <span class="Producto">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6PMod3_poh50Ouyx_vqXBVH4XCKVIgs1sJOowHCSPtQ&s=10" alt="pedialite">
+        <h3>pedialyte</h3>
+        <p class="price">$ 7500</p>
+        <button onclick="agregarProducto('pedialite', 7500 , 'encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6PMod3_poh50Ouyx_vqXBVH4XCKVIgs1sJOowHCSPtQ&s=10')">Agregar al Carrito</button>
+      </span>
+
+      <span class="Producto">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXhgDDK2zay7LCcBNLhrFKAjT0j16K0PZxSQ7PYM254A&s=10" alt="Electrolite">
+        <h3>Electrolit </h3>
+        <p class="price">$ 5000</p>
+        <button onclick="agregarProducto('Electrolite ', 5000 , 'encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXhgDDK2zay7LCcBNLhrFKAjT0j16K0PZxSQ7PYM254A&s=10')">Agregar al Carrito</button>
+      </span>
+
+      <span class="Producto">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlkMHVc0nUfHBC57ZTYNxXh4f7xvyonP5boTLCecQaIw&s=10" alt="Cetirizina">
+        <h3>Cetirizina</h3>
+        <p class="price">$ 7000</p>
+        <button onclick="agregarProducto('Cetirizina',  7000 , 'encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRlkMHVc0nUfHBC57ZTYNxXh4f7xvyonP5boTLCecQaIw&s=10')">Agregar al Carrito</button>
+      </span>
+
+      <span class="Producto">
+        <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRIcilK8SjzaGvLnA25_Oc5Qy28VtNKit-9tp4IShLt6kcKk2c" alt="Ibuprofeno">
+        <h3>Ibuprofeno 600mg </h3>
+        <p class="price">$ 3000</p>
+        <button onclick="agregarProducto('Ibuprofeno 600mg', 3000, 'encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRIcilK8SjzaGvLnA25_Oc5Qy28VtNKit-9tp4IShLt6kcKk2c')">Agregar al Carrito</button>
+      </span>
+
+      <span class="Producto">
+        <img src="https://copservir.vtexassets.com/arquivos/ids/1930336/AMOXICILINA-500-MG-GENFAR_F.png?v=639145096527230000" alt="Amoxicilina">
+        <h3>Amoxicilina 500mg </h3>
+        <p class="price">$ 4500</p>
+        <button onclick="agregarProducto('Amoxicilina 500mg', 4500, 'copservir.vtexassets.com/arquivos/ids/1930336/AMOXICILINA-500-MG-GENFAR_F.png?v=639145096527230000')">Agregar al Carrito</button>
+      </span>
+
+      <span class="Producto">
+        <img src="https://drogueriascafam.vtexassets.com/arquivos/ids/177153/comprar-en-cafam-omeprazol-20-mg-caja-con-10-capsulas-precio.jpg.jpg?v=639259777187500000" alt="Omeprazol">
+        <h3>Omeprazol 20mg </h3>
+        <p class="price">$ 3200</p>
+        <button onclick="agregarProducto('Omeprazol 20mg', 3200, 'drogueriascafam.vtexassets.com/arquivos/ids/177153/comprar-en-cafam-omeprazol-20-mg-caja-con-10-capsulas-precio.jpg.jpg?v=639259777187500000')">Agregar al Carrito</button>
+      </span>
+
+      <span class="Producto">
+        <img src="https://www.plmconnection.com/plmservices/PharmaSearchEngine/Colombia/DEF/SIDEF/400x400/genfar_acetaminofen_tabs_500mg_100caja.png" alt="Paracetamol">
+        <h3>Paracetamol 500mg </h3>
+        <p class="price">$ 2000</p>
+        <button onclick="agregarProducto('Paracetamol 500mg', 2000, 'www.plmconnection.com/plmservices/PharmaSearchEngine/Colombia/DEF/SIDEF/400x400/genfar_acetaminofen_tabs_500mg_100caja.png')">Agregar al Carrito</button>
+      </span>
+
+      <span class="Producto">
+        <img src="https://locatelcolombia.vtexassets.com/arquivos/ids/230183/7702605101634_3_GENFAR-LORATADINA-10MG-CAJA-X-10-TABLETAS.jpg?v=637330085214670000" alt="Loratadina">
+        <h3>Loratadina 10mg </h3>
+        <p class="price">$ 2800</p>
+        <button onclick="agregarProducto('Loratadina 10mg', 2800, 'locatelcolombia.vtexassets.com/arquivos/ids/230183/7702605101634_3_GENFAR-LORATADINA-10MG-CAJA-X-10-TABLETAS.jpg?v=637330085214670000')">Agregar al Carrito</button>
+      </span>
+
+      <span class="Producto">
+        <img src="https://supermercadonaturista.com/1633-large_default/vitamina-c-1000-mg-con-complejo-de-bioflavonoides-citricos-x-100-cap-healthy-america-.jpg" alt="Vitamina C">
+        <h3>Vitamina C 1000mg </h3>
+        <p class="price">$ 3500</p>
+        <button onclick="agregarProducto('Vitamina C 1000mg', 3500, 'supermercadonaturista.com/1633-large_default/vitamina-c-1000-mg-con-complejo-de-bioflavonoides-citricos-x-100-cap-healthy-america-.jpg')">Agregar al Carrito</button>
+      </span>
+
+      <span class="Producto">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJ4cqk7BpdM7vnFILRDinXj68mH3w-FGFl7ILt9PRkMMBxdfYw" alt="Alcohol en Gel">
+        <h3>Alcohol en Gel 250ml </h3>
+        <p class="price">$ 2500</p>
+        <button onclick="agregarProducto('Alcohol en Gel 250ml', 2500, 'encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJ4cqk7BpdM7vnFILRDinXj68mH3w-FGFl7ILt9PRkMMBxdfYw')">Agregar al Carrito</button>
+      </span>
+
+      <span class="Producto">
+        <img src="https://img.magnific.com/fotos-premium/concepto-salud-termometro-digital-medico-sobre-fondo-blanco_476612-9290.jpg" alt="Termometro">
+        <h3>Termometro Digital </h3>
+        <p class="price">$ 8000</p>
+        <button onclick="agregarProducto('Termometro Digital', 8000, 'img.magnific.com/fotos-premium/concepto-salud-termometro-digital-medico-sobre-fondo-blanco_476612-9290.jpg')">Agregar al Carrito</button>
+      </span>
+
+      <span class="Producto">
+        <img src="https://saluti.com.co/cdn/shop/files/venda-elastica-5x5-con-piel-medical-supplies-vista-frontal_73df101b-62ec-4613-97d3-42b81cfdf9c4.png?v=1785524915" alt="Venda Elastica">
+        <h3>Venda Elastica </h3>
+        <p class="price">$ 4000</p>
+        <button onclick="agregarProducto('Venda Elastica', 4000, 'saluti.com.co/cdn/shop/files/venda-elastica-5x5-con-piel-medical-supplies-vista-frontal_73df101b-62ec-4613-97d3-42b81cfdf9c4.png?v=1785524915')">Agregar al Carrito</button>
+      </span>
+
+      <span class="Producto">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfFQ0Rldsg7OoQKSIOJiVrfYnMn0Z5tZU4v2yb3qQ1eerRsYUAffcuCOR8NTchbNrNqavMz1X51liuEjOCzMB0lDQ_tbp6y_0FuaR45Q&s=10" alt="Suero Oral">
+        <h3>Suero Oral </h3>
+        <p class="price">$ 5000</p>
+        <button onclick="agregarProducto('Suero Oral', 5000, 'encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfFQ0Rldsg7OoQKSIOJiVrfYnMn0Z5tZU4v2yb3qQ1eerRsYUAffcuCOR8NTchbNrNqavMz1X51liuEjOCzMB0lDQ_tbp6y_0FuaR45Q&s=10')">Agregar al Carrito</button>
+      </span>
+
+    </div>
+  </section>
+
+  <div style="display: none;" id="ventana">
+    <div id="factura">
+      
+    </div>
+    <div>
+      <h2 id="pagar"></h2>
+    </div>
+    <div>
+      <label for="name">Ingrese su nombre para confirmar la compra</label>
+      <input type="text" id="nombre_cliente">
+    </div>
+    <div>
+      <button class="borrar" onclick="cancelar()">cancelar</button>
+      <button onclick="confirmar()">Confirmar</button>
+    </div>
+  </div>
+
+  
+  <section class="carrito">
+    <h2>Carrito de Compras</h2>
+    <ul id="lista-carrito">
+
+    </ul>
+    <p>Total: $ <span id="total">0</span></p>
+    <button class="pay-btn" onclick="simularPago()">Pagar</button>
+    <button class= "cancel-btn"  onclick="cancelarCompra(true)">Cancelar Compra</button>
+  </section>
+
+  <footer>
+    <p>© 2026 Pinta y Flow - Montería</p>
+  </footer>
+
+  <script src="main.js"></script>
+  
+</body>
+</html>
