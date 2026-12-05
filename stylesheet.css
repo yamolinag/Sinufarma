@@ -149,7 +149,7 @@ label{
   display: flex;
   flex-direction: row;
   gap: 10px;
-  border-bottom-color: #fff3f3;
+  border-bottom-color: #000000;
   border-bottom-width: 1px;
   border-bottom-style:dashed;
 }
