@@ -140,12 +140,14 @@ function simularPago(){
     total.innerText = "Total a pagar: " + calculartotal()
 }
 
-function cancelar(){
+function cancelar(x){
     const ventana = document.getElementById('ventana')
     const prfac = document.getElementById('factura')
     prfac.innerHTML = ``
     ventana.style.display='none'
-    notificacion("Pago Cancelado", "Se ha cancelado la compra en proceso.", true)
+    if(x){
+        notificacion("Pago Cancelado", "Se ha cancelado la compra en proceso.", true)
+    }
 }
 
 function confirmar(){
